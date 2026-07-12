@@ -1,0 +1,10 @@
+sentence-transformers==3.0.1
+numpy==1.26.4
+chromadb==0.5.5
+rank_bm25==0.2.2
+langchain-text-splitters==0.2.2
+requests==2.32.3
+streamlit==1.37.0
+matplotlib==3.9.2
+tqdm==4.66.5
+python-dotenv==1.0.1

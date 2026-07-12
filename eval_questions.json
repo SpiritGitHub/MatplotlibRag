@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Comment créer une figure avec 2 lignes et 2 colonnes de sous-graphiques ?",
+    "reponse_attendue": "plt.subplots(2, 2)",
+    "source_attendue": "arranging_axes.md"
+  },
+  {
+    "question": "Comment ajouter une légende à un graphique matplotlib ?",
+    "reponse_attendue": "ax.legend()",
+    "source_attendue": "legend_guide.md"
+  },
+  {
+    "question": "Quelle fonction retourne les handles et labels de la légende ?",
+    "reponse_attendue": "get_legend_handles_labels",
+    "source_attendue": "legend_guide.md"
+  },
+  {
+    "question": "Comment fixer les limites de l'axe des x sur un graphique ?",
+    "reponse_attendue": "ax.set_xlim",
+    "source_attendue": "autoscale.md"
+  },
+  {
+    "question": "Comment créer une grille d'Axes avec des cases qui s'étendent sur plusieurs lignes ou colonnes ?",
+    "reponse_attendue": "subplot_mosaic",
+    "source_attendue": "mosaic.md"
+  },
+  {
+    "question": "Comment afficher une image avec matplotlib ?",
+    "reponse_attendue": "imshow",
+    "source_attendue": "imshow_extent.md"
+  },
+  {
+    "question": "Comment créer une colorbar séparée d'un graphique ?",
+    "reponse_attendue": "colorbar",
+    "source_attendue": "colorbar_only.md"
+  },
+  {
+    "question": "Comment ajuster automatiquement l'espacement entre les sous-graphiques pour éviter que les titres se chevauchent ?",
+    "reponse_attendue": "tight_layout",
+    "source_attendue": "tight_layout_guide.md"
+  },
+  {
+    "question": "Quelle est l'alternative moderne à tight_layout pour ajuster l'espacement ?",
+    "reponse_attendue": "constrained_layout",
+    "source_attendue": "constrainedlayout_guide.md"
+  },
+  {
+    "question": "Comment ajouter une annotation avec une flèche pointant vers un point précis ?",
+    "reponse_attendue": "annotate",
+    "source_attendue": "annotations.md"
+  },
+  {
+    "question": "Comment changer la police de caractères utilisée dans les graphiques ?",
+    "reponse_attendue": "font",
+    "source_attendue": "fonts.md"
+  },
+  {
+    "question": "Comment écrire une formule mathématique dans un titre ou un label matplotlib ?",
+    "reponse_attendue": "mathtext",
+    "source_attendue": "mathtext.md"
+  },
+  {
+    "question": "Comment créer une animation avec matplotlib ?",
+    "reponse_attendue": "FuncAnimation",
+    "source_attendue": "animations.md"
+  },
+  {
+    "question": "Qu'est-ce que le blitting et pourquoi l'utiliser dans une animation ?",
+    "reponse_attendue": "accélérer",
+    "source_attendue": "blitting.md"
+  },
+  {
+    "question": "Comment changer le cycle de couleurs par défaut utilisé pour tracer plusieurs courbes ?",
+    "reponse_attendue": "color_cycle",
+    "source_attendue": "color_cycle.md"
+  },
+  {
+    "question": "Comment créer une colormap personnalisée ?",
+    "reponse_attendue": "LinearSegmentedColormap",
+    "source_attendue": "colormap-manipulation.md"
+  },
+  {
+    "question": "Comment normaliser les couleurs d'une colormap de façon non linéaire ?",
+    "reponse_attendue": "Normalize",
+    "source_attendue": "colormapnorms.md"
+  },
+  {
+    "question": "Où se trouve le fichier de configuration par défaut de matplotlib ?",
+    "reponse_attendue": "matplotlibrc",
+    "source_attendue": "configuration.md"
+  },
+  {
+    "question": "Comment utiliser LaTeX pour le rendu du texte dans matplotlib ?",
+    "reponse_attendue": "usetex",
+    "source_attendue": "usetex.md"
+  },
+  {
+    "question": "Comment récupérer les propriétés de police d'un objet texte matplotlib ?",
+    "reponse_attendue": "get_fontproperties",
+    "source_attendue": "text_props.md"
+  }
+]
